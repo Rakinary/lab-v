@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="pl.edu.zut.wi.dm53952"
+        version="1.0.0"
+        xmlns="http://www.w3.org/ns/widgets"
+        xmlns:cdv="http://cordova.apache.org/ns/1.0">
+
+    <name>Maksym 53952</name>
+    <description>Weather App</description>
+
+    <author email="dm53952@zut.edu.pl">
+        Maksym Drobotushchenko
+    </author>
+
+    <content src="weather.html" />
+
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+
+    <platform name="electron">
+    <icon src="res/electron/logo1.png" />
+    <preference name="ElectronSettingsFilePath" value="res/electron/settings.json" />
+    
+</platform>
+</widget>
